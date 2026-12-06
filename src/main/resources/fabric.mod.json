@@ -3,6 +3,7 @@
   "id": "activity-inspector",
   "version": "${version}",
   "name": "Activity Inspector",
+  "authors": ["TobiKr"],
   "description": "Marks chunks with underground activity using a yellow circle.",
   "environment": "client",
   "entrypoints": {
