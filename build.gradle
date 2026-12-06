@@ -11,21 +11,13 @@ base {
 
 repositories {
     mavenCentral()
-    maven {
-        name = "Meteor Dev Releases"
-        url = "https://maven.meteordev.org/releases"
-    }
-    maven {
-        name = "Meteor Dev Snapshots"
-        url = "https://maven.meteordev.org/snapshots"
-    }
 }
 
 dependencies {
     minecraft "com.mojang:minecraft:${project.minecraft_version}"
     mappings "net.fabricmc:yarn:${project.yarn_mappings}:v2"
     modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
-    modImplementation "meteordevelopment:meteor-client:${project.meteor_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
 }
 
 processResources {
